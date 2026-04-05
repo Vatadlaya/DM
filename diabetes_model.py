@@ -1,6 +1,6 @@
 import pandas as pd 
 
-df = pd.read_csv(r'C:\Users\josephmuhlari\OneDrive\Desktop\DIABETES_MELLITUS3\Diabetes_data.csv')
+df = pd.read_csv(r"C:\Users\josephmuhlari\OneDrive\Desktop\DM1\Diabetes_data.csv")
 import streamlit as st
 import pandas as pd
 import numpy as np
